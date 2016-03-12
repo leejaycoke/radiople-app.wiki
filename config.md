@@ -55,3 +55,34 @@ container = "xxx"
 temp_path = "/tmp"
 ```
 
+api.conf
+
+```
+[server]
+url = "http://api.radiople.com"
+```
+
+web.conf
+
+```
+[server]
+url = "http://radiople.com"
+```
+
+console.conf
+
+```
+[server]
+url = "http://console.radiople.com"
+```
+
+image.conf
+
+```
+[server]
+url = "http://image.radiople.com"
+
+[upload]
+max_size = 5242880
+path = "/data/image/"
+```
